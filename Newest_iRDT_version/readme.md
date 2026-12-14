@@ -1,5 +1,7 @@
 It includes code for the latest version of iRDT, optimized for MCU and FPGA
-Copyright Radu and Ioana DOGARU, Sept. 3, 2026 latest update Dec. 14, 2026 
+
+Copyright Radu and Ioana DOGARU, Sept. 3, 2026;  last update Dec. 14, 2026 
+
 For details follow updates of [paper](https://arxiv.org/abs/2608.17108)
-Run it in Colab: 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/radu-dogaru/rdt_transform_for_tiny_ml_signal_classifiers/blob/main/Newest_iRDT_version/irdt_hw.ipynb)
+
+Run it in Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/radu-dogaru/rdt_transform_for_tiny_ml_signal_classifiers/blob/main/Newest_iRDT_version/irdt_hw.ipynb)
